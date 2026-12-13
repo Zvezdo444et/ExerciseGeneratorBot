@@ -1,5 +1,7 @@
 # ExerciseGeneratorBot
 
+**English** | [Русский](README.ru.md)
+
 ![Java](https://img.shields.io/badge/Java-17%2B-orange?style=flat-square)
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-Telegram%20Bots-green?style=flat-square)
 
